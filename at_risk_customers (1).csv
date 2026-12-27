@@ -1,0 +1,898 @@
+customerID,Contract,tenure,PaymentMethod,MonthlyCharges,churn_prob,expected_net_gain
+3292-PBZEJ,Month-to-month,11,Electronic check,111.4,0.72,94.34
+5956-YHHRX,Month-to-month,21,Electronic check,104.35,0.76,92.72
+5150-ITWWB,Month-to-month,3,Electronic check,94.85,0.831,91.95
+6350-XFYGW,Month-to-month,4,Electronic check,94.75,0.798,86.02
+3320-VEOYC,Month-to-month,14,Electronic check,95.6,0.788,85.59
+7145-FEJWU,Month-to-month,12,Electronic check,105.3,0.711,84.84
+0916-QOFDP,Month-to-month,14,Electronic check,95.8,0.778,84.21
+5935-FCCNB,Month-to-month,17,Electronic check,94.2,0.792,84.21
+8161-QYMTT,Month-to-month,7,Electronic check,94.1,0.79,83.83
+5995-SNNEW,Month-to-month,23,Electronic check,104.45,0.71,83.49
+3452-GWUIN,Month-to-month,19,Electronic check,94.95,0.78,83.34
+7225-CBZPL,Month-to-month,17,Electronic check,94.8,0.772,81.71
+9290-SHCMB,Month-to-month,13,Electronic check,96.85,0.755,81.69
+9094-AZPHK,Month-to-month,15,Electronic check,100.15,0.724,80.47
+7668-XCFYV,Month-to-month,17,Electronic check,92.55,0.783,80.43
+6734-GMPVK,Month-to-month,5,Electronic check,105.3,0.688,80.33
+7398-SKNQZ,Month-to-month,3,Electronic check,94.9,0.755,78.98
+2081-VEYEH,Month-to-month,3,Electronic check,107.95,0.66,78.19
+6969-MVBAI,Month-to-month,9,Electronic check,90.1,0.79,78.18
+3001-UNBTL,Month-to-month,29,Electronic check,103.95,0.683,77.88
+3629-ZNKXA,Month-to-month,17,Electronic check,101.8,0.696,77.57
+4298-OYIFC,Month-to-month,15,Electronic check,103.45,0.685,77.54
+0365-BZUWY,Month-to-month,17,Electronic check,102.55,0.69,77.45
+4847-TAJYI,Month-to-month,6,Electronic check,89.35,0.792,77.43
+0187-QSXOE,Month-to-month,7,Electronic check,89,0.793,77.08
+4115-NZRKS,Month-to-month,7,Electronic check,89.15,0.792,77.08
+4927-WWOOZ,Month-to-month,2,Electronic check,91.45,0.772,77.05
+7392-YYPYJ,Month-to-month,22,Electronic check,100.65,0.7,76.9
+7577-SWIFR,Month-to-month,1,Electronic check,89.25,0.79,76.84
+2107-FBPTK,Month-to-month,30,Electronic check,104.1,0.676,76.74
+3318-NMQXL,Month-to-month,3,Electronic check,92,0.757,75.43
+2545-EBUPK,Month-to-month,2,Electronic check,84.05,0.827,75.18
+3096-GKWEB,Month-to-month,18,Electronic check,94.75,0.73,74.55
+8313-NDOIA,Month-to-month,24,Electronic check,104.15,0.663,74.23
+7402-EYFXX,Month-to-month,26,Electronic check,93.6,0.735,73.9
+6851-WEFYX,Month-to-month,35,Electronic check,100.8,0.678,73.08
+6215-NQCPY,Month-to-month,15,Electronic check,99.7,0.685,73
+9279-CJEOJ,Month-to-month,21,Bank transfer (automatic),95.4,0.71,71.93
+4445-ZJNMU,Month-to-month,9,Credit card (automatic),99.3,0.681,71.81
+1941-HOSAM,Month-to-month,1,Electronic check,90.1,0.751,71.76
+4273-MBHYA,Month-to-month,1,Electronic check,89.35,0.756,71.65
+0420-HLGXF,Month-to-month,39,Electronic check,99.75,0.677,71.63
+2754-SDJRD,Month-to-month,8,Credit card (automatic),100.15,0.674,71.53
+9919-KNPOO,Month-to-month,21,Electronic check,94.3,0.715,71.31
+8087-LGYHQ,Month-to-month,9,Electronic check,94.05,0.717,71.31
+1960-UYCNN,Month-to-month,10,Electronic check,95.25,0.703,70.58
+3338-CVVEH,Month-to-month,12,Electronic check,94.55,0.707,70.38
+6986-IXNDM,Month-to-month,14,Electronic check,92.9,0.72,70.37
+8622-ZLFKO,Month-to-month,6,Electronic check,90.75,0.736,70.29
+3489-HHPFY,Month-to-month,2,Electronic check,84.05,0.792,69.86
+6583-KQJLK,Month-to-month,15,Electronic check,94.65,0.703,69.85
+5760-IFJOZ,Month-to-month,3,Mailed check,107.95,0.615,69.53
+6030-REHUX,Month-to-month,28,Electronic check,110.85,0.599,69.52
+1393-IMKZG,Month-to-month,1,Electronic check,95.85,0.692,69.45
+9402-ORRAH,Month-to-month,15,Electronic check,91.5,0.725,69.41
+9360-OMDZZ,Month-to-month,24,Electronic check,94.1,0.705,69.41
+4060-LDNLU,Month-to-month,7,Electronic check,96.2,0.687,68.91
+2809-ZMYOQ,Month-to-month,32,Electronic check,101.35,0.651,68.84
+5168-MSWXT,Month-to-month,8,Electronic check,94.75,0.694,68.33
+1028-FFNJK,Month-to-month,30,Electronic check,101.5,0.647,68.24
+5947-SGKCL,Month-to-month,15,Bank transfer (automatic),105.35,0.622,67.98
+2371-JQHZZ,Month-to-month,24,Electronic check,93,0.704,67.9
+4912-PIGUY,Month-to-month,1,Electronic check,84.6,0.773,67.72
+4929-XIHVW,Month-to-month,2,Credit card (automatic),95.5,0.685,67.69
+0480-BIXDE,Month-to-month,19,Electronic check,96.8,0.674,67.36
+6630-UJZMY,Month-to-month,4,Electronic check,83.25,0.78,66.9
+4132-KALRO,Month-to-month,4,Mailed check,100.85,0.642,66.55
+1173-XZPYF,Month-to-month,11,Electronic check,89.2,0.726,66.53
+3462-BJQQA,Month-to-month,6,Electronic check,89.75,0.72,66.3
+8739-XNIKG,Month-to-month,5,Electronic check,84,0.769,66.21
+0722-SVSFK,Month-to-month,7,Electronic check,100.4,0.642,66.06
+5382-SOYZL,Month-to-month,22,Electronic check,95.1,0.678,66.05
+2665-NPTGL,Month-to-month,26,Bank transfer (automatic),98.1,0.657,65.97
+4566-NECEV,Month-to-month,5,Electronic check,96.55,0.664,65.36
+5348-CAGXB,Month-to-month,12,Electronic check,89.55,0.715,65.26
+9547-ITEFG,Month-to-month,9,Credit card (automatic),102.6,0.624,65.22
+2984-AFWNC,Month-to-month,3,Electronic check,95.4,0.67,64.98
+8818-DOPVL,Month-to-month,46,Electronic check,104.45,0.611,64.93
+1641-RQDAY,Month-to-month,32,Electronic check,100.4,0.635,64.78
+5937-EORGB,Month-to-month,15,Electronic check,96.5,0.66,64.56
+2985-FMWYF,Month-to-month,23,Electronic check,93.5,0.68,64.52
+1666-JXLKU,Month-to-month,37,Electronic check,100.05,0.634,64.18
+9129-UXERG,Month-to-month,18,Credit card (automatic),103.6,0.61,63.81
+8242-SOQUO,Month-to-month,5,Electronic check,84.7,0.746,63.67
+2439-LYPMQ,Month-to-month,38,Electronic check,102.6,0.615,63.53
+2123-AGEEN,Month-to-month,7,Electronic check,84.35,0.747,63.43
+7858-GTZSP,Month-to-month,12,Electronic check,86.55,0.725,62.89
+4716-HHKQH,Month-to-month,20,Electronic check,107.05,0.585,62.77
+6116-RFVHN,Month-to-month,34,Electronic check,100.45,0.621,62.37
+4884-ZTHVF,Month-to-month,8,Electronic check,87.1,0.716,62.23
+2657-VPXTA,Month-to-month,10,Electronic check,88.85,0.702,62.2
+4686-UXDML,Month-to-month,21,Credit card (automatic),99.85,0.624,62.11
+8709-KRDVL,Month-to-month,33,Electronic check,100,0.622,61.88
+2215-ZAFGX,Month-to-month,9,Electronic check,85.5,0.726,61.76
+6198-RTPMF,Month-to-month,17,Electronic check,92.6,0.67,61.67
+1104-TNLZA,Month-to-month,28,Electronic check,105.8,0.586,61.54
+7315-WYOAW,Month-to-month,13,Electronic check,100.75,0.613,61.19
+1200-TUZHR,Month-to-month,8,Electronic check,85.2,0.72,60.46
+6507-ZJSUR,Month-to-month,23,Electronic check,90.45,0.678,60.36
+0771-WLCLA,Month-to-month,16,Electronic check,112.95,0.542,60.11
+4813-HQMGZ,Month-to-month,8,Electronic check,90.25,0.676,59.83
+1932-UEDCX,Month-to-month,33,Bank transfer (automatic),100.6,0.603,59.25
+8875-AKBYH,Month-to-month,20,Electronic check,84.35,0.719,59.24
+2080-CAZNM,Month-to-month,41,Electronic check,104.4,0.581,59.23
+6229-LSCKB,Month-to-month,6,Electronic check,79.7,0.76,59.02
+3588-WSTTJ,Month-to-month,35,Electronic check,99.05,0.61,58.85
+6242-MBHPK,Month-to-month,23,Electronic check,95.1,0.636,58.82
+7748-UMTRK,Month-to-month,30,Electronic check,101.3,0.597,58.79
+2876-GZYZC,Month-to-month,13,Electronic check,85.95,0.703,58.69
+9957-YODKZ,Month-to-month,6,Electronic check,80.8,0.747,58.65
+7439-DKZTW,Month-to-month,1,Electronic check,80.55,0.749,58.54
+4395-PZMSN,Month-to-month,5,Electronic check,85.55,0.705,58.51
+4853-OITSN,Month-to-month,5,Electronic check,89.15,0.675,58.37
+0147-ESWWR,Month-to-month,39,Electronic check,101.25,0.594,58.3
+5429-LWCMV,Month-to-month,12,Electronic check,89.15,0.674,58.23
+1628-BIZYP,Month-to-month,1,Electronic check,85,0.706,57.95
+8059-UDZFY,Month-to-month,33,Bank transfer (automatic),105.35,0.568,57.66
+6407-UTSLV,Month-to-month,2,Bank transfer (automatic),83.8,0.713,57.57
+7714-YXSMB,Month-to-month,26,Bank transfer (automatic),100.5,0.594,57.43
+0396-YCHWO,Month-to-month,36,Electronic check,95.4,0.625,57.28
+7379-FNIUJ,Month-to-month,2,Electronic check,100.2,0.592,56.86
+0447-RXSGD,Month-to-month,24,Bank transfer (automatic),99.65,0.593,56.34
+1751-NCDLI,Month-to-month,46,Electronic check,98.85,0.597,56.25
+4234-XTNEA,Month-to-month,2,Electronic check,79.95,0.736,55.96
+3951-NJCVI,Month-to-month,42,Electronic check,95.05,0.618,55.78
+7994-UYIVZ,Month-to-month,8,Bank transfer (automatic),85.65,0.684,55.45
+6357-JJPQT,Month-to-month,3,Electronic check,80.5,0.726,55.18
+0114-PEGZZ,Month-to-month,33,Electronic check,107.55,0.543,55.16
+6137-NICCO,Month-to-month,6,Mailed check,94.05,0.62,55
+3644-QXEHN,Month-to-month,13,Electronic check,97,0.601,54.88
+8266-VBFQL,Month-to-month,4,Electronic check,90.4,0.644,54.75
+2603-HVKCG,Month-to-month,31,Electronic check,101.4,0.574,54.69
+1197-BVMVG,Month-to-month,4,Electronic check,74.45,0.781,54.66
+4633-MKHYU,Month-to-month,9,Mailed check,88.4,0.657,54.54
+3191-CSNMG,Month-to-month,3,Electronic check,80.7,0.719,54.49
+1754-GKYPY,Month-to-month,22,Bank transfer (automatic),89.75,0.645,54.14
+5339-PXDVH,Month-to-month,4,Electronic check,90.65,0.638,54.09
+2789-HQBOU,Month-to-month,3,Electronic check,80.35,0.72,54.06
+4123-DVHPH,Month-to-month,9,Electronic check,88.05,0.656,54.03
+8118-TJAFG,Month-to-month,9,Electronic check,101.5,0.568,53.68
+8800-JOOCF,Month-to-month,12,Electronic check,84.05,0.684,53.5
+2692-BUCFV,Month-to-month,29,Bank transfer (automatic),101.45,0.567,53.49
+2077-MPJQO,Month-to-month,7,Electronic check,75.4,0.763,53.49
+9971-ZWPBF,Month-to-month,34,Electronic check,108.9,0.527,53.35
+0848-ZGQIJ,Month-to-month,16,Bank transfer (automatic),94.65,0.606,53.24
+9208-OLGAQ,Month-to-month,18,Electronic check,84.95,0.675,53.17
+0432-CAJZV,Month-to-month,3,Mailed check,90.7,0.631,53.07
+2697-NQBPF,Month-to-month,34,Electronic check,105.35,0.544,53.07
+2688-BHGOG,Month-to-month,9,Electronic check,79.55,0.719,52.98
+3422-GALYP,Month-to-month,2,Electronic check,79.45,0.719,52.84
+6833-JMZYP,Month-to-month,15,Credit card (automatic),94,0.607,52.72
+0021-IKXGC,Month-to-month,1,Electronic check,72.1,0.791,52.65
+3211-AAPKX,Month-to-month,20,Mailed check,98.55,0.579,52.65
+1251-STYSZ,Month-to-month,4,Electronic check,80.25,0.71,52.61
+6786-OBWQR,Month-to-month,5,Electronic check,80.85,0.704,52.38
+0168-XZKBB,Month-to-month,19,Electronic check,86.85,0.654,52.27
+3427-GGZZI,Month-to-month,19,Electronic check,89.1,0.638,52.26
+9334-GWGOW,Month-to-month,7,Electronic check,74.85,0.759,52.26
+1379-FRVEB,Month-to-month,15,Electronic check,91,0.623,52.02
+3597-MVHJT,Month-to-month,27,Bank transfer (automatic),95.6,0.592,51.95
+0258-NOKBL,Month-to-month,3,Electronic check,90.4,0.625,51.72
+5091-HFAZW,Month-to-month,2,Electronic check,91.15,0.62,51.71
+2018-PZKMU,Month-to-month,9,Electronic check,103.1,0.546,51.39
+5288-AHOUP,Month-to-month,11,Electronic check,78.5,0.718,51.39
+0674-DGMAQ,Month-to-month,32,Electronic check,93.5,0.602,51.34
+9121-PHQSR,Month-to-month,16,Credit card (automatic),85.05,0.661,51.19
+4647-MUZON,Month-to-month,18,Credit card (automatic),95.95,0.586,51.12
+6267-DCFFZ,Month-to-month,30,Electronic check,90.05,0.623,51
+2824-MYYBN,Month-to-month,37,Electronic check,95.25,0.589,50.97
+6645-MXQJT,Month-to-month,2,Electronic check,97.1,0.578,50.97
+6088-BXMRG,Month-to-month,32,Electronic check,98.85,0.567,50.86
+4090-KPJIP,Month-to-month,3,Electronic check,74.95,0.747,50.75
+7426-RHZGU,Month-to-month,9,Bank transfer (automatic),95.9,0.583,50.61
+2018-QKYGT,Month-to-month,1,Electronic check,81.05,0.688,50.43
+0434-CSFON,Month-to-month,47,Electronic check,100.5,0.555,50.38
+9314-IJWSQ,Month-to-month,14,Electronic check,84.8,0.657,50.28
+0899-LIIBW,Month-to-month,34,Electronic check,100.85,0.552,50.27
+5144-TVGLP,Month-to-month,38,Electronic check,94.75,0.587,50.14
+1452-VOQCH,Month-to-month,1,Electronic check,75.1,0.738,49.76
+7928-VJYAB,Month-to-month,11,Electronic check,90.6,0.612,49.76
+2832-KJCRD,Month-to-month,38,Electronic check,103.65,0.531,49.08
+9133-AYJZG,Month-to-month,23,Credit card (automatic),98.7,0.558,49.07
+8734-DKSTZ,Month-to-month,10,Electronic check,85.95,0.64,48.98
+8035-PWSEV,Month-to-month,6,Electronic check,89.25,0.616,48.94
+5692-ICXLW,Month-to-month,31,Electronic check,90.7,0.606,48.87
+1302-UHBDD,Month-to-month,20,Electronic check,89.95,0.611,48.85
+6559-PDZLR,Month-to-month,26,Electronic check,98.65,0.556,48.67
+4749-OJKQU,Month-to-month,4,Electronic check,75.65,0.723,48.5
+5216-WASFJ,Month-to-month,31,Electronic check,84.85,0.645,48.47
+3878-AVSOQ,Month-to-month,1,Electronic check,71.25,0.766,48.3
+0840-DFEZH,Month-to-month,7,Electronic check,75.35,0.721,47.8
+4998-IKFSE,Month-to-month,30,Electronic check,100.45,0.54,47.71
+4521-YEEHE,Month-to-month,18,Electronic check,88.85,0.61,47.62
+1320-REHCS,Month-to-month,52,Electronic check,110.75,0.488,47.2
+7901-TBKJX,Month-to-month,56,Electronic check,101.05,0.534,47.06
+2587-EKXTS,Month-to-month,44,Electronic check,111.5,0.483,46.85
+4583-PARNH,Month-to-month,16,Electronic check,91.55,0.588,46.84
+1226-IENZN,Month-to-month,16,Electronic check,78.75,0.683,46.79
+0093-EXYQL,Month-to-month,40,Electronic check,91.55,0.587,46.71
+5117-IFGPS,Month-to-month,29,Electronic check,84.3,0.637,46.66
+3384-CTMSF,Month-to-month,47,Electronic check,104.1,0.516,46.65
+2800-QQUSO,Month-to-month,42,Electronic check,100.3,0.535,46.64
+5183-SNMJQ,Month-to-month,10,Credit card (automatic),95.1,0.564,46.56
+7363-QTBIW,Month-to-month,9,Electronic check,79.75,0.672,46.47
+0112-QAWRZ,Month-to-month,16,Bank transfer (automatic),90.8,0.59,46.46
+1219-NNDDO,Month-to-month,9,Electronic check,76.85,0.697,46.35
+5934-RMPOV,Month-to-month,22,Electronic check,84.75,0.631,46.3
+8775-ERLNB,Month-to-month,1,Electronic check,74.3,0.72,46.3
+3199-XGZCY,Month-to-month,8,Electronic check,75.25,0.709,46.05
+8903-WMRNW,Month-to-month,15,Electronic check,101.75,0.524,45.99
+8800-ZKRFW,Month-to-month,30,Electronic check,107.5,0.496,45.96
+2786-GCDPI,Month-to-month,50,Electronic check,104.95,0.507,45.87
+4238-JSSWH,Month-to-month,35,Bank transfer (automatic),102.05,0.522,45.84
+8714-CTZJW,Month-to-month,4,Credit card (automatic),82.85,0.642,45.81
+2880-FPNAE,Month-to-month,2,Electronic check,74.2,0.717,45.77
+6860-YRJZP,Month-to-month,9,Electronic check,74.05,0.718,45.74
+9741-YLNTD,Month-to-month,6,Bank transfer (automatic),87.95,0.605,45.73
+8107-KNCIM,Month-to-month,14,Electronic check,75.1,0.708,45.68
+0793-TWELN,Month-to-month,4,Electronic check,80.15,0.663,45.63
+2038-OEQZH,Month-to-month,4,Electronic check,86.05,0.617,45.58
+6435-SRWBJ,Month-to-month,5,Electronic check,82.75,0.642,45.57
+3003-CMDUU,Month-to-month,25,Electronic check,95.15,0.558,45.5
+5899-OUVKV,Month-to-month,31,Electronic check,94.5,0.561,45.49
+5647-FXOTP,Month-to-month,60,Electronic check,105.9,0.501,45.46
+4612-SSVHJ,Month-to-month,20,Electronic check,81.45,0.651,45.39
+7517-LDMPS,Month-to-month,12,Electronic check,84.6,0.626,45.36
+7044-YAACC,Month-to-month,4,Electronic check,70.2,0.754,45.3
+5928-QLDHB,Month-to-month,9,Electronic check,76.25,0.693,45.18
+1508-DFXCU,Month-to-month,12,Electronic check,81.45,0.649,45.14
+9605-WGJVW,Month-to-month,1,Electronic check,70.2,0.751,44.91
+9054-FOWNV,Month-to-month,22,Electronic check,88.75,0.594,44.9
+7354-OIJLX,Month-to-month,9,Electronic check,75.85,0.695,44.9
+2504-DSHIH,Month-to-month,23,Electronic check,86.8,0.607,44.81
+0928-XUTSN,Month-to-month,13,Electronic check,80.5,0.654,44.74
+5628-FCGYG,Month-to-month,21,Electronic check,84.1,0.626,44.74
+9050-IKDZA,Month-to-month,2,Mailed check,81.5,0.645,44.65
+1766-GKNMI,Month-to-month,29,Electronic check,84.9,0.619,44.55
+0225-ZORZP,Month-to-month,3,Electronic check,84.3,0.622,44.43
+9093-FPDLG,Month-to-month,11,Electronic check,94.2,0.557,44.4
+8541-QVFKM,Month-to-month,8,Electronic check,73.5,0.71,43.95
+3904-UKFRE,Month-to-month,4,Electronic check,80.1,0.65,43.67
+6481-ESCNL,Month-to-month,29,Bank transfer (automatic),100.55,0.517,43.59
+3030-YDNRM,Month-to-month,8,Electronic check,74.85,0.694,43.52
+5630-IXDXV,Month-to-month,47,Electronic check,106.35,0.487,43.32
+9603-OAIHC,Month-to-month,1,Electronic check,70.05,0.739,43.24
+5666-CYCYZ,Month-to-month,24,Electronic check,89.55,0.578,43.18
+4183-MYFRB,Month-to-month,21,Electronic check,90.05,0.575,43.13
+6918-UMQCG,Month-to-month,5,Electronic check,80.2,0.644,43.01
+9058-MJLZC,Month-to-month,24,Electronic check,94.6,0.546,43
+5701-YVSVF,Month-to-month,11,Electronic check,82.9,0.623,42.92
+5989-PGKJB,Month-to-month,16,Electronic check,86.25,0.598,42.79
+2254-DLXRI,Month-to-month,1,Mailed check,79.15,0.651,42.76
+5599-HVLTW,Month-to-month,14,Bank transfer (automatic),80.35,0.641,42.73
+2507-QZPQS,Month-to-month,15,Electronic check,95.7,0.536,42.38
+3174-RKMOW,Month-to-month,35,Electronic check,109.95,0.465,42.08
+2959-FENLU,Month-to-month,9,Credit card (automatic),85.3,0.599,42.03
+3370-HXOPH,Month-to-month,3,Electronic check,76.1,0.672,42.02
+4062-HBMOS,Month-to-month,52,Electronic check,103.05,0.496,41.99
+3317-VLGQT,Month-to-month,14,Electronic check,78.1,0.654,41.89
+4128-ETESU,Month-to-month,47,Electronic check,99.7,0.512,41.81
+1608-GMEWB,Month-to-month,45,Bank transfer (automatic),93.9,0.542,41.68
+6818-DJXAA,Month-to-month,10,Electronic check,91.1,0.559,41.61
+1580-BMCMR,Month-to-month,19,Electronic check,87.3,0.583,41.6
+3295-YVUSR,Month-to-month,2,Mailed check,72.6,0.701,41.57
+0644-OQMDK,Month-to-month,4,Electronic check,70.65,0.72,41.55
+6496-JDSSB,Month-to-month,8,Bank transfer (automatic),80,0.636,41.52
+4299-SIMNS,Month-to-month,9,Electronic check,81.15,0.626,41.51
+9167-APMXZ,Month-to-month,22,Bank transfer (automatic),84.15,0.604,41.49
+3167-SNQPL,Month-to-month,38,Electronic check,101.15,0.502,41.47
+0315-LVCRK,Month-to-month,11,Electronic check,84.8,0.598,41.33
+3420-YJLQT,Month-to-month,2,Electronic check,79.55,0.637,41.2
+3853-LYGAM,Month-to-month,17,Bank transfer (automatic),95.65,0.529,41.16
+6856-RAURS,Month-to-month,2,Mailed check,74.9,0.676,41.14
+7422-WNBTY,Month-to-month,33,Electronic check,93.35,0.541,40.91
+5119-KEPFY,Month-to-month,36,Bank transfer (automatic),95,0.531,40.88
+7048-GXDAY,Month-to-month,39,Electronic check,106.4,0.474,40.82
+7181-OQCUT,Month-to-month,21,Mailed check,103.85,0.486,40.78
+3855-ONCAR,Month-to-month,4,Mailed check,78.9,0.638,40.56
+7952-OBOYL,Month-to-month,3,Mailed check,89.85,0.56,40.52
+8189-XRIKE,Month-to-month,32,Electronic check,90.95,0.552,40.42
+2874-YXVVA,Month-to-month,34,Electronic check,105.1,0.478,40.4
+7823-JSOAG,Month-to-month,3,Electronic check,74.5,0.672,40.12
+9278-VZKCD,Month-to-month,52,Electronic check,109.1,0.459,40.08
+8132-YPVBX,Month-to-month,6,Mailed check,85.95,0.582,40.01
+9696-RMYBA,Month-to-month,5,Mailed check,80.1,0.624,39.96
+3312-UUMZW,Month-to-month,32,Credit card (automatic),98.85,0.505,39.94
+0027-KWYKW,Month-to-month,23,Electronic check,83.75,0.597,39.93
+9799-CAYJJ,Month-to-month,2,Electronic check,69.3,0.721,39.9
+8309-IEYJD,Month-to-month,1,Mailed check,70.6,0.707,39.88
+4559-UWIHT,Month-to-month,14,Electronic check,82.65,0.602,39.58
+7206-PQBBZ,Month-to-month,11,Electronic check,70.2,0.707,39.32
+3797-FKOGQ,Month-to-month,11,Electronic check,86.2,0.575,39.26
+6212-ATMLK,Month-to-month,50,Electronic check,95.7,0.518,39.25
+2823-LKABH,Month-to-month,18,Bank transfer (automatic),95.05,0.521,39.19
+1016-DJTSV,Month-to-month,8,Electronic check,69.7,0.71,39.08
+7394-LWLYN,Month-to-month,2,Electronic check,70.15,0.703,38.79
+2739-CACDQ,Month-to-month,17,Credit card (automatic),82.65,0.596,38.73
+2674-MIAHT,Month-to-month,4,Mailed check,80.3,0.614,38.71
+5542-TBBWB,Month-to-month,1,Electronic check,69.9,0.705,38.7
+3365-SAIGS,Month-to-month,17,Electronic check,83.55,0.589,38.57
+6198-ZFIOJ,Month-to-month,5,Electronic check,75.6,0.65,38.4
+8325-QRPZR,Month-to-month,7,Electronic check,75.15,0.653,38.32
+9633-XQABV,Month-to-month,3,Electronic check,70.25,0.698,38.26
+4770-UEZOX,Month-to-month,2,Electronic check,74.75,0.656,38.25
+4482-EWFMI,Month-to-month,2,Electronic check,69.7,0.703,38.24
+5857-TYBCJ,Month-to-month,44,Electronic check,89.2,0.549,38.15
+5439-WIKXB,Month-to-month,41,Electronic check,94.55,0.518,38.09
+6077-BDPXA,Month-to-month,3,Electronic check,70.15,0.696,37.85
+7508-SMHXL,Month-to-month,15,Credit card (automatic),89,0.548,37.78
+1689-YQBYY,Month-to-month,12,Electronic check,76.6,0.637,37.77
+2135-DQWAQ,Month-to-month,5,Mailed check,85.3,0.571,37.71
+1640-PLFMP,Month-to-month,1,Electronic check,70.25,0.693,37.58
+9717-QEBGU,Month-to-month,2,Electronic check,70.3,0.69,37.33
+5271-DBYSJ,Month-to-month,11,Credit card (automatic),79.15,0.613,37.3
+7465-ZZRVX,Month-to-month,1,Electronic check,70.35,0.689,37.29
+1550-EENBN,Month-to-month,31,Electronic check,104.35,0.465,37.28
+5482-VXSXJ,Month-to-month,22,Mailed check,93.2,0.52,37.27
+7321-VGNKU,Month-to-month,2,Electronic check,70.35,0.689,37.21
+4480-QQRHC,Month-to-month,8,Bank transfer (automatic),74.05,0.654,37.2
+4690-PKDQG,Month-to-month,42,Electronic check,95.55,0.506,37
+2322-VCZHZ,Month-to-month,23,Electronic check,90,0.537,36.96
+3771-PZOBW,Month-to-month,20,Credit card (automatic),90.7,0.532,36.93
+4619-EVPHY,One year,20,Bank transfer (automatic),91,0.53,36.85
+8104-OSKWT,Month-to-month,12,Electronic check,79.8,0.604,36.83
+0620-DLSLK,Month-to-month,13,Mailed check,81.9,0.589,36.82
+2897-DOVND,Month-to-month,2,Electronic check,69.8,0.691,36.81
+2799-ARNLO,Month-to-month,5,Electronic check,69.35,0.695,36.71
+7278-CKDNC,Month-to-month,24,Electronic check,80.5,0.598,36.67
+4059-IIEBK,Month-to-month,7,Bank transfer (automatic),78.55,0.613,36.64
+8378-LKJAF,Month-to-month,38,Credit card (automatic),101.15,0.476,36.61
+9508-ILZDG,Month-to-month,34,Electronic check,96.35,0.499,36.56
+1307-ATKGB,Month-to-month,24,Electronic check,89.55,0.536,36.45
+0082-OQIQY,Month-to-month,29,Electronic check,94.2,0.509,36.38
+0018-NYROU,Month-to-month,5,Electronic check,68.95,0.694,36.19
+7245-NIIWQ,Month-to-month,3,Electronic check,69.85,0.685,36.18
+4854-CIDCF,Month-to-month,3,Electronic check,73.85,0.647,36.06
+1035-IPQPU,Month-to-month,63,Electronic check,103.5,0.462,35.98
+1475-VWVDO,Month-to-month,7,Electronic check,74.9,0.638,35.98
+4301-VVZKA,Month-to-month,16,Electronic check,75.4,0.633,35.97
+7801-KICAO,Month-to-month,18,Electronic check,74.15,0.643,35.82
+0921-OHLVP,Month-to-month,22,Electronic check,83.05,0.574,35.81
+9355-NPPFS,Month-to-month,26,Electronic check,78.8,0.604,35.66
+9904-EHEVJ,Month-to-month,32,Mailed check,91.35,0.521,35.62
+8563-OYMQY,Month-to-month,17,Credit card (automatic),90.95,0.523,35.58
+5626-MGTUK,Month-to-month,20,Bank transfer (automatic),89.1,0.534,35.57
+2675-DHUTR,Month-to-month,58,Electronic check,98.9,0.479,35.23
+2187-PKZAY,Month-to-month,12,Bank transfer (automatic),79.95,0.592,35.18
+5119-NZPTV,Month-to-month,2,Electronic check,70.1,0.675,35.12
+2038-LLMLM,Month-to-month,48,Electronic check,103.85,0.455,35.05
+0508-OOLTO,Month-to-month,2,Electronic check,71.65,0.658,34.91
+1833-TCXKK,Month-to-month,45,Bank transfer (automatic),107.75,0.437,34.71
+8873-GLDMH,Month-to-month,6,Mailed check,73.85,0.637,34.71
+3196-NVXLZ,Month-to-month,25,Mailed check,84.6,0.556,34.66
+0455-XFASS,Month-to-month,3,Electronic check,69.55,0.676,34.6
+5019-GQVCR,Month-to-month,43,Electronic check,84.85,0.554,34.57
+3916-NRPAP,Month-to-month,3,Credit card (automatic),85.7,0.548,34.52
+3587-PMCOY,One year,10,Electronic check,98.9,0.475,34.47
+6705-LXORM,Month-to-month,5,Electronic check,70.05,0.67,34.43
+6377-WHAOX,Month-to-month,60,Electronic check,106.15,0.442,34.38
+4137-BTIKL,Month-to-month,2,Mailed check,90.75,0.516,34.37
+1482-OXZSY,Month-to-month,30,Bank transfer (automatic),100.4,0.467,34.35
+2460-NGXBJ,Month-to-month,11,Credit card (automatic),75.2,0.623,34.34
+1194-HVAIF,Month-to-month,27,Credit card (automatic),95,0.493,34.33
+3703-KBKZP,Month-to-month,16,Bank transfer (automatic),74.45,0.628,34.19
+0196-JTUQI,Month-to-month,9,Credit card (automatic),75.2,0.621,34
+5399-ZIMKF,Month-to-month,5,Electronic check,74.65,0.625,33.97
+9494-MRNYX,Month-to-month,10,Electronic check,75.05,0.621,33.93
+6719-OXYBR,Month-to-month,15,Electronic check,85.3,0.547,33.93
+5043-TRZWM,Month-to-month,1,Electronic check,75.55,0.617,33.93
+1658-TJVOA,Month-to-month,6,Electronic check,74.1,0.629,33.9
+1212-GLHMD,Month-to-month,3,Mailed check,86.05,0.541,33.73
+0564-MUUQK,Month-to-month,20,Bank transfer (automatic),95.5,0.487,33.7
+0581-MDMPW,Month-to-month,24,Credit card (automatic),88.95,0.521,33.49
+0139-IVFJG,Month-to-month,2,Electronic check,90.35,0.513,33.38
+9979-RGMZT,One year,7,Mailed check,94.05,0.492,33.37
+5652-MSDEY,Month-to-month,10,Mailed check,75.75,0.611,33.35
+7072-MBHEV,Month-to-month,11,Credit card (automatic),78.1,0.593,33.32
+9927-DSWDF,Month-to-month,22,Electronic check,104.6,0.442,33.15
+9529-OFXHY,Month-to-month,15,Bank transfer (automatic),87.75,0.526,33.12
+8224-DWCKX,Month-to-month,12,Credit card (automatic),73.3,0.629,32.99
+0177-PXBAT,Month-to-month,33,Bank transfer (automatic),109.9,0.419,32.93
+9773-PEQBZ,Month-to-month,10,Electronic check,79.85,0.577,32.93
+4947-DSMXK,Month-to-month,34,Bank transfer (automatic),97.7,0.471,32.89
+9779-DPNEJ,Month-to-month,22,Electronic check,80.15,0.574,32.87
+6339-YPSAH,Month-to-month,9,Electronic check,73.8,0.623,32.76
+2027-CWDNU,Month-to-month,18,Electronic check,85.6,0.537,32.75
+9168-INPSZ,Month-to-month,44,Electronic check,104.15,0.441,32.71
+3914-FDRHP,Month-to-month,9,Electronic check,86.25,0.532,32.67
+3352-ALMCK,Month-to-month,40,Mailed check,102.65,0.447,32.65
+3453-RTHJQ,Month-to-month,6,Electronic check,69.1,0.664,32.6
+8490-BXHEO,Month-to-month,18,Credit card (automatic),80.55,0.569,32.55
+3411-WLRSQ,Month-to-month,3,Bank transfer (automatic),74.6,0.614,32.39
+2378-VTKDH,Month-to-month,65,Electronic check,104.35,0.438,32.27
+6923-JHPMP,Month-to-month,2,Electronic check,80.45,0.568,32.24
+7268-IGMFD,Month-to-month,18,Bank transfer (automatic),93.9,0.486,32.16
+1472-TNCWL,Month-to-month,36,Electronic check,94.7,0.482,32.13
+5032-MIYKT,Month-to-month,1,Mailed check,70.7,0.645,32.1
+4291-SHSBH,Month-to-month,7,Electronic check,69.55,0.655,32.01
+1077-HUUJM,Month-to-month,7,Electronic check,71.05,0.641,31.97
+2252-ISRNH,One year,9,Electronic check,90.35,0.504,31.92
+2277-DJJDL,Month-to-month,60,Electronic check,99,0.459,31.83
+2800-VEQXM,Month-to-month,3,Mailed check,74.75,0.607,31.68
+6693-FRIRW,Month-to-month,18,Credit card (automatic),101.3,0.448,31.64
+9903-LYSAB,Month-to-month,18,Electronic check,73.15,0.62,31.63
+1730-ZMAME,Month-to-month,32,Electronic check,79.5,0.57,31.55
+5022-KVDQT,Month-to-month,27,Electronic check,81.3,0.557,31.5
+6522-YRBXD,Month-to-month,35,Electronic check,94.55,0.478,31.44
+3761-FLYZI,Month-to-month,65,Bank transfer (automatic),108.8,0.416,31.42
+5405-ZMYXQ,Month-to-month,8,Credit card (automatic),74.6,0.606,31.4
+0439-IFYUN,Month-to-month,18,Electronic check,74.7,0.605,31.39
+9408-HRXRK,Month-to-month,45,Electronic check,105.15,0.429,31.26
+3524-WQDSG,Month-to-month,43,Bank transfer (automatic),99.3,0.454,31.23
+2495-KZNFB,Month-to-month,33,Electronic check,90.65,0.498,31.19
+6486-LHTMA,One year,31,Electronic check,90.7,0.497,31.19
+1845-CSBRZ,Month-to-month,22,Bank transfer (automatic),85.35,0.528,31.16
+2905-KFQUV,Month-to-month,2,Credit card (automatic),70.4,0.64,31.13
+3956-MGXOG,Month-to-month,28,Electronic check,80.6,0.559,31.12
+8012-SOUDQ,Month-to-month,43,Electronic check,90.25,0.499,31.03
+2227-JRSJX,Month-to-month,21,Bank transfer (automatic),99.15,0.454,30.98
+8270-RKSAP,Month-to-month,9,Electronic check,70.5,0.638,30.95
+6103-BOCOU,Month-to-month,26,Electronic check,80.7,0.557,30.89
+4536-PLEQY,Month-to-month,12,Credit card (automatic),85.05,0.528,30.87
+2070-XYMFH,Month-to-month,23,Mailed check,79.35,0.566,30.79
+7326-RIGQZ,Month-to-month,6,Electronic check,69.8,0.643,30.78
+5222-IMUKT,Month-to-month,32,Electronic check,91.05,0.493,30.77
+6551-GNYDG,Month-to-month,14,Bank transfer (automatic),80.9,0.554,30.73
+2424-WVHPL,Month-to-month,1,Electronic check,74.7,0.6,30.71
+5982-FPVQN,Month-to-month,37,Electronic check,95.15,0.471,30.65
+2262-SLNVK,Month-to-month,1,Electronic check,70.1,0.639,30.6
+0650-BWOZN,Month-to-month,18,Electronic check,73.55,0.608,30.47
+1013-QCWAM,Month-to-month,66,Electronic check,100.8,0.443,30.4
+3966-HRMZA,Month-to-month,3,Mailed check,75.05,0.595,30.38
+0428-IKYCP,Month-to-month,22,Bank transfer (automatic),87,0.513,30.26
+2916-BQZLN,Month-to-month,19,Electronic check,84.75,0.526,30.17
+5129-JLPIS,Month-to-month,25,Electronic check,105.5,0.422,30.07
+8982-NHAVY,One year,27,Bank transfer (automatic),100.5,0.443,30.06
+5226-NOZFC,Month-to-month,26,Electronic check,85.75,0.518,29.9
+1452-KIOVK,Month-to-month,22,Credit card (automatic),89.1,0.498,29.8
+2672-TGEFF,Month-to-month,37,Electronic check,88.8,0.499,29.8
+1258-YMZNM,One year,27,Bank transfer (automatic),110.5,0.401,29.75
+5331-RGMTT,Month-to-month,54,Credit card (automatic),99.05,0.447,29.63
+3223-DWFIO,Month-to-month,4,Electronic check,69.35,0.636,29.45
+0581-BXBUB,Month-to-month,4,Electronic check,72.75,0.607,29.44
+8272-ONJLV,One year,12,Electronic check,95.7,0.46,29.16
+9840-EFJQB,Month-to-month,1,Electronic check,74.35,0.591,29.05
+5442-BHQNG,Month-to-month,2,Electronic check,70.35,0.624,29.02
+9617-INGJY,Month-to-month,1,Mailed check,70.6,0.621,28.94
+5879-SESNB,Month-to-month,11,Electronic check,75.25,0.583,28.91
+3545-CNWRG,Month-to-month,49,Electronic check,98.35,0.444,28.6
+0682-USIXD,Month-to-month,21,Electronic check,86.05,0.507,28.55
+2325-NBPZG,Month-to-month,3,Electronic check,74.55,0.585,28.44
+1384-RCUXW,Month-to-month,16,Mailed check,80.55,0.539,28.1
+9659-QEQSY,Month-to-month,45,Electronic check,115.65,0.375,28.09
+3692-JHONH,One year,52,Electronic check,106.5,0.407,27.99
+7011-CVEUC,Month-to-month,25,Credit card (automatic),95.7,0.452,27.89
+0141-YEAYS,Month-to-month,27,Bank transfer (automatic),86.45,0.5,27.86
+3323-CPBWR,Month-to-month,23,Credit card (automatic),96.9,0.446,27.83
+0111-KLBQG,Month-to-month,32,Mailed check,93.95,0.46,27.78
+2080-GKCWQ,Month-to-month,2,Electronic check,74.95,0.576,27.72
+8123-QBNAZ,Month-to-month,36,Credit card (automatic),104.5,0.413,27.66
+3420-ZDBMA,Month-to-month,5,Mailed check,71.45,0.603,27.59
+5950-AAAGJ,Month-to-month,18,Bank transfer (automatic),84.3,0.511,27.59
+6175-IRFIT,Month-to-month,5,Mailed check,78.75,0.547,27.59
+3496-LFSZU,Month-to-month,4,Electronic check,70.5,0.61,27.45
+4450-DLLMH,Month-to-month,2,Credit card (automatic),71.3,0.602,27.31
+2974-GGUXS,Month-to-month,36,Credit card (automatic),91.95,0.467,27.26
+8384-FZBJK,Month-to-month,57,Electronic check,100.6,0.427,27.23
+7586-ZATGZ,Month-to-month,40,Electronic check,84.9,0.504,27.05
+5760-FXFVO,Month-to-month,6,Electronic check,78.95,0.54,26.78
+9576-SYUHJ,Month-to-month,37,Electronic check,91.15,0.468,26.76
+4553-DVPZG,Month-to-month,62,Electronic check,101.35,0.421,26.73
+0376-OIWME,Month-to-month,36,Electronic check,93.6,0.455,26.73
+3071-VBYPO,Month-to-month,3,Electronic check,89.85,0.474,26.71
+7892-QVYKW,Month-to-month,23,Electronic check,85.6,0.498,26.67
+8617-ENBDS,Month-to-month,3,Credit card (automatic),73.6,0.578,26.62
+8456-QDAVC,Month-to-month,19,Bank transfer (automatic),78.7,0.541,26.6
+0491-KAPQG,Month-to-month,21,Electronic check,73.7,0.577,26.59
+9506-UXUSK,Month-to-month,13,Electronic check,70.15,0.606,26.54
+9793-WECQC,Month-to-month,23,Mailed check,95.3,0.445,26.39
+8212-DJRCH,Month-to-month,5,Mailed check,90.35,0.47,26.36
+9921-QFQUL,Month-to-month,23,Mailed check,90.15,0.47,26.2
+9053-EJUNL,Month-to-month,41,Electronic check,89.2,0.474,26.15
+0701-RFGFI,Month-to-month,49,Bank transfer (automatic),95.4,0.443,26.12
+7460-ITWWP,Month-to-month,45,Electronic check,86.1,0.49,25.94
+2920-RNCEZ,Month-to-month,1,Credit card (automatic),69.95,0.603,25.91
+6591-QGOYB,Month-to-month,17,Bank transfer (automatic),106.65,0.395,25.81
+8687-BAFGU,Month-to-month,1,Electronic check,74,0.569,25.76
+2811-POVEX,Month-to-month,23,Bank transfer (automatic),88.45,0.476,25.75
+6168-YBYNP,Month-to-month,59,Electronic check,111.35,0.378,25.71
+5153-RTHKF,Month-to-month,34,Electronic check,85.35,0.492,25.63
+7576-JMYWV,Month-to-month,46,Electronic check,110.2,0.381,25.6
+4840-ORQXB,Month-to-month,56,Electronic check,104.75,0.401,25.56
+7483-IQWIB,Month-to-month,37,Electronic check,92.95,0.451,25.53
+5453-AXEPF,Month-to-month,17,Bank transfer (automatic),80.5,0.521,25.53
+0380-NEAVX,One year,34,Electronic check,99.85,0.42,25.49
+7018-WBJNK,Month-to-month,13,Credit card (automatic),78.3,0.535,25.47
+7658-UYUQS,Month-to-month,21,Bank transfer (automatic),86.55,0.484,25.45
+4983-CCWMC,Month-to-month,3,Mailed check,69.6,0.602,25.41
+4546-FOKWR,Month-to-month,16,Credit card (automatic),74.75,0.56,25.37
+0481-SUMCB,One year,45,Bank transfer (automatic),102.15,0.41,25.37
+9796-BPKIW,Month-to-month,8,Credit card (automatic),69.95,0.598,25.23
+5605-IYGFG,Month-to-month,7,Bank transfer (automatic),69.85,0.597,25.06
+5312-UXESG,Month-to-month,41,Bank transfer (automatic),98.05,0.425,25.02
+4741-WWJQZ,Month-to-month,2,Electronic check,80.15,0.52,25.02
+4029-HPFVY,Month-to-month,3,Mailed check,70.3,0.593,24.99
+6710-HSJRD,Month-to-month,61,Electronic check,114.1,0.365,24.91
+8849-AYPTR,Month-to-month,33,Electronic check,91.25,0.455,24.77
+7852-LECYP,Month-to-month,13,Credit card (automatic),93.8,0.443,24.73
+8981-FJGLA,Month-to-month,11,Mailed check,78,0.532,24.65
+0570-BFQHT,Month-to-month,9,Electronic check,80.55,0.515,24.61
+7813-ZGGAW,Month-to-month,31,Bank transfer (automatic),96.6,0.429,24.61
+8695-ARGXZ,Month-to-month,34,Electronic check,75.55,0.549,24.6
+5716-LIBJC,One year,13,Credit card (automatic),104.15,0.397,24.48
+0265-PSUAE,Month-to-month,16,Bank transfer (automatic),100.7,0.411,24.42
+4220-TINQT,Month-to-month,61,Electronic check,106.35,0.388,24.21
+4329-YPDDQ,Month-to-month,20,Bank transfer (automatic),108.2,0.381,24.2
+5044-LRQAQ,Month-to-month,7,Bank transfer (automatic),69.2,0.594,24
+3370-GQEAL,Month-to-month,30,Electronic check,85.45,0.48,23.86
+9274-UARKJ,Month-to-month,15,Bank transfer (automatic),83.2,0.493,23.85
+9885-AIBVB,Month-to-month,29,Electronic check,85.8,0.478,23.84
+8785-CJSHH,Month-to-month,60,Electronic check,99.8,0.411,23.83
+7982-VCELR,Month-to-month,36,Credit card (automatic),94.8,0.432,23.76
+3955-JBZZM,Month-to-month,20,Electronic check,78.8,0.519,23.67
+2675-OTVVJ,Month-to-month,31,Electronic check,89.45,0.457,23.64
+0666-UXTJO,Month-to-month,34,Credit card (automatic),85.2,0.48,23.62
+1746-TGTWV,Month-to-month,1,Credit card (automatic),75.35,0.541,23.35
+1421-HCERK,Month-to-month,30,Bank transfer (automatic),105.7,0.385,23.32
+9944-AEXBM,Month-to-month,32,Bank transfer (automatic),85.65,0.474,23.05
+9699-UBQFS,Month-to-month,43,Electronic check,94.5,0.429,22.95
+3312-ZWLGF,Month-to-month,29,Electronic check,79.3,0.511,22.87
+1173-NOEYG,Month-to-month,27,Bank transfer (automatic),90.15,0.449,22.84
+3197-ARFOY,Month-to-month,19,Mailed check,105,0.385,22.82
+8778-LMWTJ,Month-to-month,9,Electronic check,74.85,0.54,22.8
+1818-ESQMW,Month-to-month,27,Electronic check,89.2,0.453,22.8
+6741-EGCBI,Month-to-month,30,Credit card (automatic),90.5,0.447,22.74
+8631-WUXGY,Month-to-month,46,Electronic check,99.8,0.405,22.73
+6988-CJEYV,Month-to-month,49,Electronic check,98.7,0.409,22.73
+2203-GHNWN,Month-to-month,24,Mailed check,79.65,0.507,22.72
+7233-DRTRF,Month-to-month,63,Electronic check,102.4,0.394,22.68
+9365-SRSZE,Month-to-month,27,Electronic check,70.55,0.572,22.61
+9432-VOFYX,Month-to-month,17,Electronic check,70.8,0.569,22.57
+0817-HSUSE,Month-to-month,1,Electronic check,75.5,0.534,22.56
+0221-WMXNQ,Month-to-month,4,Electronic check,75.35,0.534,22.49
+5650-YLIBA,Month-to-month,31,Electronic check,81.15,0.496,22.42
+6862-CQUMB,Month-to-month,37,Credit card (automatic),96.1,0.418,22.32
+3002-WQZWT,Month-to-month,29,Electronic check,74.2,0.54,22.18
+8016-NCFVO,Month-to-month,55,Electronic check,116.5,0.344,22.16
+5302-BDJNT,Month-to-month,35,Electronic check,95.5,0.419,22.1
+8329-UTMVM,One year,27,Bank transfer (automatic),104.65,0.383,22.06
+5233-AOZUF,Month-to-month,29,Electronic check,74.95,0.534,21.99
+5606-AMZBO,Month-to-month,10,Credit card (automatic),78.15,0.512,21.97
+6034-YMTOB,Month-to-month,5,Mailed check,75.65,0.528,21.94
+3932-IJWDZ,Month-to-month,45,Bank transfer (automatic),103.65,0.385,21.89
+9450-TRJUU,Month-to-month,35,Electronic check,83.15,0.48,21.84
+9281-OFDMF,Month-to-month,39,Electronic check,90.7,0.44,21.84
+0958-YHXGP,Month-to-month,7,Mailed check,69.9,0.571,21.83
+1469-LBJQJ,Month-to-month,66,Electronic check,105.2,0.379,21.8
+9233-PSYHO,One year,45,Bank transfer (automatic),100.15,0.398,21.79
+1855-AGAWH,One year,31,Electronic check,93.8,0.425,21.77
+8630-FJLIB,Month-to-month,18,Electronic check,69.8,0.571,21.7
+4360-PNRQB,Month-to-month,18,Bank transfer (automatic),75.6,0.526,21.59
+9518-XXBXE,Month-to-month,10,Electronic check,75.3,0.528,21.54
+7020-OZKXZ,Month-to-month,9,Credit card (automatic),75.5,0.526,21.51
+4879-GZLFH,Month-to-month,42,Electronic check,92.15,0.431,21.48
+2452-KDRRH,Month-to-month,67,Credit card (automatic),101.4,0.391,21.32
+2911-WDXMV,Month-to-month,18,Credit card (automatic),80.55,0.491,21.13
+8543-MSDMF,Month-to-month,3,Electronic check,77.4,0.51,21.04
+9714-EDSUC,Month-to-month,4,Mailed check,94.9,0.416,20.99
+4811-JBUVU,Month-to-month,30,Credit card (automatic),89.9,0.438,20.83
+4828-FAZPK,Month-to-month,16,Credit card (automatic),79.95,0.491,20.69
+8584-KMVXD,Month-to-month,8,Electronic check,75.6,0.519,20.68
+6729-GDNGC,Month-to-month,20,Bank transfer (automatic),80.7,0.486,20.66
+9643-AVVWI,Month-to-month,3,Electronic check,80,0.491,20.66
+2014-MKGMH,One year,46,Electronic check,101.1,0.388,20.64
+8535-SFUTN,Month-to-month,61,Electronic check,106.45,0.368,20.6
+8160-HOWOX,Month-to-month,7,Electronic check,66.85,0.586,20.48
+2694-CIUMO,Month-to-month,12,Credit card (automatic),79.55,0.492,20.47
+3737-XBQDD,Month-to-month,24,Bank transfer (automatic),84.85,0.459,20.06
+5294-DMSFH,Month-to-month,29,Credit card (automatic),87.8,0.443,19.97
+4391-LNRXK,Month-to-month,22,Bank transfer (automatic),94.95,0.409,19.95
+1769-GRUIK,Month-to-month,18,Electronic check,71.1,0.546,19.87
+1346-UFHAX,Month-to-month,13,Credit card (automatic),80,0.485,19.83
+3161-GETRM,Month-to-month,34,Credit card (automatic),90.05,0.431,19.79
+2432-TFSMK,One year,18,Credit card (automatic),89.6,0.433,19.78
+5016-IBERQ,Month-to-month,23,Electronic check,84.25,0.46,19.77
+8486-AYEQH,Month-to-month,31,Electronic check,76.05,0.509,19.74
+5461-QKNTN,Month-to-month,43,Electronic check,94.3,0.411,19.72
+9800-ONTFE,Month-to-month,22,Bank transfer (automatic),75.8,0.511,19.7
+6458-CYIDZ,Month-to-month,5,Electronic check,80.7,0.48,19.66
+5022-JNQEQ,Month-to-month,9,Electronic check,75.85,0.509,19.48
+5609-IMCGG,Month-to-month,15,Credit card (automatic),84.35,0.457,19.42
+7129-CAKJW,Month-to-month,17,Bank transfer (automatic),80.05,0.482,19.41
+1319-YLZJG,Month-to-month,12,Electronic check,84.6,0.456,19.41
+7901-HXJVA,Month-to-month,14,Electronic check,76.45,0.504,19.31
+0869-PAPRP,Month-to-month,26,Credit card (automatic),85.7,0.449,19.25
+3088-LHEFH,Month-to-month,11,Bank transfer (automatic),79,0.487,19.2
+6847-KJLTS,Month-to-month,58,Bank transfer (automatic),100.4,0.383,19.18
+8040-MNRTF,Month-to-month,1,Mailed check,71.1,0.54,19.14
+0829-XXPLX,Month-to-month,20,Bank transfer (automatic),89.4,0.429,19.1
+3005-TYFRD,Month-to-month,55,Credit card (automatic),103.65,0.37,19.04
+6259-WJQLC,Month-to-month,32,Credit card (automatic),81.1,0.473,18.99
+9732-EQMWY,Month-to-month,49,Electronic check,99.4,0.386,18.98
+9137-UIYPG,Month-to-month,35,Electronic check,106.9,0.358,18.91
+2325-WINES,One year,32,Credit card (automatic),104.05,0.368,18.9
+7682-AZNDK,Month-to-month,34,Electronic check,89.85,0.425,18.71
+5981-ZVXOT,One year,35,Electronic check,108.35,0.352,18.68
+7272-QDCKA,One year,28,Electronic check,100.2,0.381,18.66
+2347-WKKAE,Month-to-month,42,Electronic check,94.4,0.404,18.57
+5649-RXQTV,Month-to-month,51,Electronic check,99,0.384,18.45
+8058-DMYRU,Month-to-month,54,Electronic check,90.05,0.422,18.37
+2573-GYRUU,Month-to-month,48,Credit card (automatic),91.05,0.417,18.35
+2373-NTKOD,Month-to-month,8,Electronic check,66.25,0.573,18.34
+0411-EZJZE,Month-to-month,3,Electronic check,60.25,0.63,18.31
+0577-WHMEV,Month-to-month,16,Electronic check,90.7,0.418,18.26
+3130-ICDUP,Month-to-month,2,Credit card (automatic),80.55,0.47,18.19
+2604-IJPDU,Month-to-month,20,Electronic check,96.55,0.392,18.18
+1391-UBDAR,Month-to-month,11,Electronic check,72.9,0.518,18.01
+0118-JPNOY,Month-to-month,26,Credit card (automatic),85.8,0.44,18.01
+1685-BQULA,Month-to-month,40,Bank transfer (automatic),93.4,0.404,17.97
+3717-OEAUQ,Month-to-month,2,Mailed check,70.7,0.534,17.96
+6075-SLNIL,Month-to-month,38,Credit card (automatic),95.1,0.397,17.96
+7567-ECMCM,Month-to-month,24,Credit card (automatic),79.85,0.472,17.89
+7064-FRRSW,One year,48,Electronic check,99,0.381,17.87
+2085-BOJKI,One year,17,Bank transfer (automatic),96.65,0.39,17.83
+7924-GJZFI,Month-to-month,25,Electronic check,69.3,0.544,17.83
+5886-VLQVU,Month-to-month,35,Bank transfer (automatic),89.85,0.419,17.7
+8468-EHYJA,Month-to-month,57,Electronic check,99.65,0.377,17.68
+7855-DIWPO,Month-to-month,21,Electronic check,68.65,0.548,17.67
+5671-UUNXD,One year,50,Electronic check,100.65,0.373,17.66
+2883-ILGWO,Month-to-month,57,Bank transfer (automatic),104.9,0.358,17.52
+1548-FEHVL,Month-to-month,61,Electronic check,106.2,0.353,17.52
+6635-CPNUN,Month-to-month,28,Credit card (automatic),96.6,0.388,17.52
+5712-AHQNN,Month-to-month,43,Electronic check,91.65,0.409,17.5
+8212-CRQXP,Month-to-month,22,Credit card (automatic),80,0.468,17.32
+1399-UBQIU,Month-to-month,11,Electronic check,69.35,0.539,17.31
+2133-TSRRM,Month-to-month,34,Bank transfer (automatic),105.35,0.355,17.3
+5122-CYFXA,Month-to-month,3,Electronic check,75.3,0.496,17.16
+0537-QYZZN,Month-to-month,24,Electronic check,79.85,0.467,17.16
+8990-ZXLSU,Month-to-month,9,Electronic check,69.05,0.539,16.95
+8819-IMISP,Month-to-month,31,Electronic check,80.45,0.462,16.84
+0468-YRPXN,Month-to-month,29,Credit card (automatic),98.8,0.375,16.72
+5055-MGMGF,Month-to-month,65,Electronic check,105.05,0.352,16.62
+2523-EWWZL,Month-to-month,27,Electronic check,76.1,0.486,16.52
+2386-OWURY,Month-to-month,58,Electronic check,95.3,0.388,16.48
+8564-LDKFL,One year,40,Bank transfer (automatic),106,0.348,16.45
+2615-YVMYX,Month-to-month,71,Electronic check,107.5,0.343,16.36
+7130-YXBRO,Month-to-month,48,Bank transfer (automatic),111.45,0.331,16.33
+2359-KLTEK,Month-to-month,41,Bank transfer (automatic),94.9,0.388,16.31
+8120-JDCAM,Month-to-month,4,Mailed check,69.55,0.53,16.31
+7277-OZCGZ,Month-to-month,22,Electronic check,89.05,0.413,16.26
+5977-CKHON,Month-to-month,43,Bank transfer (automatic),92.55,0.397,16.19
+0410-IPFTY,Month-to-month,31,Bank transfer (automatic),83.85,0.438,16.09
+4526-ZJJTM,Month-to-month,25,Bank transfer (automatic),88.4,0.415,16.05
+2971-SGAFL,Month-to-month,13,Electronic check,78.75,0.466,16.03
+7126-RBHSD,Month-to-month,17,Electronic check,78.9,0.464,15.97
+2041-JIJCI,Month-to-month,5,Electronic check,64,0.573,15.97
+6557-BZXLQ,Month-to-month,16,Electronic check,69.65,0.526,15.89
+7030-NJVDP,Month-to-month,24,Electronic check,89.25,0.41,15.87
+2105-PHWON,Month-to-month,33,Credit card (automatic),95,0.385,15.78
+7789-HKSBS,One year,42,Bank transfer (automatic),105.2,0.346,15.6
+7975-TZMLR,One year,47,Electronic check,103.1,0.353,15.57
+2360-RDGRO,Month-to-month,65,Electronic check,104.25,0.349,15.51
+4760-THGOT,Month-to-month,43,Electronic check,94.1,0.386,15.46
+2074-GUHPQ,Month-to-month,17,Credit card (automatic),92.7,0.392,15.42
+7978-DKUQH,Month-to-month,25,Electronic check,74.6,0.487,15.33
+2501-XWWTZ,Month-to-month,11,Electronic check,70.2,0.516,15.21
+2067-QYTCF,Month-to-month,64,Electronic check,111.15,0.326,15.15
+0641-EVBOJ,Month-to-month,3,Mailed check,82.3,0.439,15.03
+7351-KYHQH,Month-to-month,7,Electronic check,64.95,0.556,14.96
+2468-SJFLM,Month-to-month,1,Mailed check,74.3,0.485,14.93
+8152-UOBNY,One year,50,Electronic check,106.8,0.338,14.92
+5035-BVCXS,Month-to-month,11,Mailed check,75.9,0.474,14.74
+2027-WKXMW,Month-to-month,63,Electronic check,108.75,0.33,14.62
+7529-ZDFXI,Month-to-month,57,Electronic check,89.85,0.399,14.47
+3714-NTNFO,Month-to-month,49,Electronic check,84.5,0.424,14.45
+3162-KKZXO,One year,55,Electronic check,100.15,0.357,14.3
+0089-IIQKO,Month-to-month,39,Credit card (automatic),99.95,0.357,14.22
+3452-ABWRL,Month-to-month,47,Credit card (automatic),86.05,0.415,14.21
+0422-UXFAP,One year,51,Electronic check,98.85,0.361,14.16
+3466-RITXD,Month-to-month,26,Credit card (automatic),92.4,0.385,14.09
+9921-EZKBY,Month-to-month,33,Bank transfer (automatic),95.3,0.373,14.06
+5651-YLPRD,Month-to-month,32,Electronic check,86.1,0.413,13.94
+6652-YFFJO,Month-to-month,11,Electronic check,64.9,0.547,13.86
+7537-CBQUZ,Month-to-month,63,Bank transfer (automatic),109.4,0.324,13.85
+8782-LKFPK,Month-to-month,44,Mailed check,90.4,0.392,13.77
+1956-YIFGE,One year,22,Mailed check,100.05,0.353,13.61
+7562-UXTPG,Month-to-month,13,Mailed check,70.15,0.503,13.51
+1866-OBPNR,Month-to-month,1,Credit card (automatic),74.6,0.473,13.46
+6745-JEFZB,Month-to-month,35,Credit card (automatic),91.5,0.384,13.31
+4948-WBBKL,Month-to-month,36,Bank transfer (automatic),74.9,0.469,13.3
+1728-CXQBE,Month-to-month,64,Electronic check,94.25,0.373,13.3
+5628-RKIFK,Month-to-month,49,Credit card (automatic),101.55,0.345,13.08
+2122-YWVYA,Month-to-month,18,Electronic check,75.4,0.465,13.07
+5175-WLYXL,Month-to-month,22,Mailed check,78.85,0.444,13.05
+2040-VZIKE,Month-to-month,49,Mailed check,100.85,0.347,13.03
+0943-ZQPXH,Month-to-month,44,Bank transfer (automatic),92.95,0.376,12.94
+2921-XWDJH,Month-to-month,38,Electronic check,83.45,0.419,12.89
+2476-YGEFM,Month-to-month,29,Credit card (automatic),76,0.459,12.84
+1785-BPHTP,Month-to-month,28,Electronic check,85.45,0.408,12.74
+7410-OIEDU,Month-to-month,10,Mailed check,79.85,0.436,12.64
+2207-QPJED,Month-to-month,37,Electronic check,90,0.387,12.63
+6362-QHAFM,One year,42,Electronic check,108.3,0.321,12.6
+3349-ANQNH,One year,59,Electronic check,99.5,0.348,12.38
+9398-MMQTO,Month-to-month,3,Credit card (automatic),74.45,0.465,12.34
+4176-FXYBO,Month-to-month,54,Electronic check,109.55,0.316,12.34
+5118-MUEYH,Month-to-month,48,Credit card (automatic),105.1,0.329,12.25
+4989-LIXVT,Month-to-month,68,Electronic check,95.9,0.361,12.24
+9470-XCCEM,Month-to-month,35,Bank transfer (automatic),89.65,0.385,12.15
+4191-XOVOM,Month-to-month,63,Electronic check,105.4,0.326,11.84
+9620-ENEJV,Month-to-month,6,Credit card (automatic),70.55,0.487,11.79
+9919-YLNNG,Month-to-month,42,Bank transfer (automatic),103.8,0.33,11.71
+2144-BFDSO,Month-to-month,50,Bank transfer (automatic),108.75,0.315,11.6
+4480-MBMLB,One year,36,Bank transfer (automatic),104.8,0.326,11.58
+5035-PGZXH,One year,56,Electronic check,106.8,0.32,11.57
+1216-BGTSP,Month-to-month,45,Credit card (automatic),108.45,0.315,11.56
+4821-SJHJV,Month-to-month,32,Electronic check,89.6,0.382,11.53
+6078-VESFR,Month-to-month,13,Bank transfer (automatic),70.45,0.485,11.52
+7718-RXDGG,Month-to-month,15,Bank transfer (automatic),68.6,0.497,11.42
+6260-ONULR,Month-to-month,1,Mailed check,62.8,0.543,11.4
+8404-GFGCZ,Month-to-month,4,Electronic check,65.6,0.519,11.25
+8677-HDZEE,Month-to-month,56,Bank transfer (automatic),105.45,0.323,11.22
+2969-QWUBZ,Month-to-month,2,Electronic check,51.4,0.66,11.06
+3987-KQDDU,Month-to-month,9,Electronic check,75.6,0.448,10.91
+6807-SIWJI,One year,38,Electronic check,104.85,0.322,10.85
+6646-JPPHA,Month-to-month,14,Electronic check,78.85,0.428,10.82
+9777-WJJPR,Month-to-month,31,Credit card (automatic),88.65,0.381,10.81
+6692-YQHXC,Month-to-month,16,Credit card (automatic),69.95,0.483,10.77
+6416-YJTTB,Month-to-month,11,Bank transfer (automatic),79.5,0.424,10.68
+4465-VDKIQ,Month-to-month,18,Electronic check,77.8,0.433,10.64
+9822-WMWVG,Month-to-month,41,Electronic check,106.5,0.316,10.64
+5600-KTXFM,Month-to-month,2,Mailed check,69.95,0.481,10.56
+3969-GYXEL,Month-to-month,11,Electronic check,76.4,0.44,10.52
+6217-TOWGS,Month-to-month,17,Bank transfer (automatic),75.4,0.446,10.5
+5149-TGWDZ,One year,21,Mailed check,104.55,0.321,10.33
+0599-XNYDO,Month-to-month,20,Bank transfer (automatic),69.8,0.48,10.28
+9909-IDLEK,Month-to-month,20,Mailed check,96.8,0.346,10.26
+7826-VVKWT,Two year,24,Electronic check,96.55,0.346,10.19
+4007-NHVHI,Month-to-month,56,Electronic check,96.85,0.345,10.14
+9552-TGUZV,Month-to-month,8,Mailed check,75,0.445,10.1
+0730-KOAVE,Month-to-month,30,Credit card (automatic),94.3,0.354,10.01
+8552-OBVRU,Month-to-month,48,Electronic check,104.5,0.319,9.97
+4983-CLMLV,Month-to-month,52,Credit card (automatic),102.7,0.324,9.93
+3481-JHUZH,Month-to-month,41,Electronic check,80.25,0.414,9.85
+2235-DWLJU,Month-to-month,6,Electronic check,44.4,0.748,9.81
+4097-YODCF,One year,34,Electronic check,103.8,0.32,9.75
+0080-OROZO,One year,35,Electronic check,99.25,0.334,9.74
+4660-IRIBM,Month-to-month,18,Mailed check,87.9,0.378,9.74
+6233-HXJMX,Month-to-month,45,Credit card (automatic),89.3,0.371,9.7
+1552-AAGRX,Month-to-month,30,Bank transfer (automatic),106.4,0.312,9.7
+5213-TWWJU,Month-to-month,28,Electronic check,91,0.364,9.55
+2960-NKRSO,Month-to-month,24,Electronic check,85.95,0.385,9.5
+9052-VKDUW,Month-to-month,65,Credit card (automatic),109.4,0.302,9.47
+3898-GUYTS,Month-to-month,45,Electronic check,97.05,0.34,9.43
+4993-JCRGJ,Month-to-month,26,Mailed check,84.3,0.392,9.42
+9495-SKLKD,Month-to-month,45,Bank transfer (automatic),95.95,0.343,9.33
+2519-LBNQL,One year,60,Electronic check,104.35,0.315,9.23
+7967-HYCDE,Month-to-month,8,Bank transfer (automatic),70.7,0.462,8.78
+7296-PIXQY,Month-to-month,14,Electronic check,70.2,0.465,8.74
+3094-JOJAI,Month-to-month,18,Mailed check,74.15,0.44,8.69
+9469-WEJBT,Month-to-month,37,Electronic check,90.35,0.361,8.66
+7251-LJBQN,One year,40,Credit card (automatic),103.75,0.313,8.51
+9822-OAOVB,Month-to-month,1,Electronic check,55.45,0.585,8.38
+4657-FWVFY,Month-to-month,40,Credit card (automatic),96.35,0.337,8.38
+8993-IZEUX,Month-to-month,7,Bank transfer (automatic),69.15,0.469,8.38
+0674-EYYZV,Month-to-month,1,Electronic check,54.65,0.593,8.34
+3569-EDBPQ,Month-to-month,24,Electronic check,84.35,0.384,8.32
+7964-VEXDG,Month-to-month,21,Electronic check,80.35,0.403,8.27
+3956-CJUST,Month-to-month,23,Bank transfer (automatic),75.4,0.429,8.23
+5895-QSXOD,Month-to-month,9,Mailed check,70.05,0.462,8.21
+1228-ZLNBX,Month-to-month,21,Mailed check,75.3,0.429,8.17
+2792-LSHWX,Month-to-month,1,Mailed check,83.4,0.387,8.15
+0327-WFZSY,One year,39,Electronic check,100,0.323,8.15
+6874-SGLHU,One year,30,Bank transfer (automatic),97,0.333,8.1
+7077-XJMET,Month-to-month,12,Electronic check,74.15,0.435,8.02
+9389-ACWBI,Month-to-month,5,Credit card (automatic),69.95,0.461,8.01
+7284-BUYEC,Month-to-month,5,Credit card (automatic),50.95,0.63,7.81
+1636-NTNCO,Month-to-month,4,Credit card (automatic),50.95,0.63,7.74
+3234-VKACU,Month-to-month,2,Electronic check,70.3,0.455,7.62
+5501-TVMGM,Month-to-month,1,Electronic check,55.25,0.579,7.59
+1427-VERSM,Month-to-month,56,Electronic check,98.7,0.324,7.56
+3657-COGMW,Month-to-month,52,Credit card (automatic),108.1,0.294,7.2
+5419-JKZNQ,Month-to-month,30,Mailed check,77.9,0.407,7.1
+8648-PFRMP,Month-to-month,14,Electronic check,46.35,0.684,7.09
+1910-FMXJM,Month-to-month,36,Electronic check,80.4,0.394,7.08
+7159-FVYPK,Month-to-month,3,Bank transfer (automatic),69.15,0.459,7.08
+9626-VFRGG,Month-to-month,41,Bank transfer (automatic),88.5,0.357,6.9
+3583-KRKMD,Month-to-month,18,Bank transfer (automatic),75.9,0.416,6.86
+1174-FGIFN,One year,28,Electronic check,90.45,0.349,6.85
+6778-YSNIH,Month-to-month,2,Electronic check,59,0.533,6.59
+2806-MLNTI,One year,52,Bank transfer (automatic),105.1,0.299,6.55
+5522-NYKPB,Month-to-month,25,Electronic check,85.9,0.366,6.52
+9356-AXGMP,One year,38,Electronic check,110.7,0.283,6.44
+0365-GXEZS,Month-to-month,18,Electronic check,78.2,0.4,6.35
+2208-UGTGR,Month-to-month,56,Electronic check,98.6,0.317,6.28
+4724-WXVWF,Month-to-month,48,Electronic check,95.4,0.327,6.16
+5816-QVHRX,Month-to-month,37,Credit card (automatic),100.3,0.31,5.94
+4636-JGAAI,Month-to-month,34,Mailed check,88.85,0.349,5.86
+6173-GOLSU,Month-to-month,67,Credit card (automatic),94.65,0.327,5.74
+6994-KERXL,Month-to-month,4,Electronic check,55.9,0.554,5.7
+1357-BIJKI,One year,50,Electronic check,98.25,0.315,5.69
+6080-TCMYC,Month-to-month,40,Electronic check,81.2,0.381,5.68
+5934-TSSAU,Month-to-month,23,Credit card (automatic),75.3,0.41,5.57
+5543-QDCRY,Month-to-month,4,Electronic check,56.4,0.547,5.51
+0064-YIJGF,Month-to-month,27,Bank transfer (automatic),75.75,0.407,5.49
+9272-LSVYH,Month-to-month,10,Mailed check,70.15,0.438,5.29
+2139-FQHLM,Month-to-month,19,Mailed check,89.95,0.341,5.21
+6726-WEXXK,One year,27,Electronic check,85.9,0.357,5.21
+2988-PLAHS,One year,3,Electronic check,69.95,0.438,5.12
+1304-BCCFO,Month-to-month,9,Mailed check,70.05,0.436,5.03
+2378-HTWFW,Month-to-month,35,Credit card (automatic),91,0.335,4.95
+6908-VVYHM,Month-to-month,65,Electronic check,90.65,0.336,4.87
+6891-JPYFF,Month-to-month,48,Credit card (automatic),105.25,0.289,4.84
+7318-EIVKO,Month-to-month,8,Electronic check,59.25,0.514,4.84
+8903-XEBGX,Month-to-month,2,Electronic check,55.3,0.551,4.83
+5433-KYGHE,Month-to-month,14,Mailed check,86,0.354,4.77
+4010-YLMVT,Month-to-month,56,Credit card (automatic),106.6,0.285,4.74
+7587-AOVVU,Month-to-month,27,Electronic check,100.75,0.302,4.69
+8495-LJDFO,Month-to-month,64,Bank transfer (automatic),108.95,0.279,4.64
+6234-PFPXL,Month-to-month,22,Credit card (automatic),95.9,0.316,4.51
+0988-JRWWP,Month-to-month,3,Electronic check,54.2,0.559,4.5
+3192-LNKRK,Month-to-month,34,Mailed check,84.05,0.36,4.44
+8544-GOQSH,Month-to-month,14,Credit card (automatic),80.05,0.377,4.39
+7245-JMTTQ,One year,51,Electronic check,111.5,0.271,4.38
+1784-EZDKJ,One year,51,Bank transfer (automatic),106.8,0.283,4.36
+2931-SVLTV,Month-to-month,40,Credit card (automatic),110.1,0.274,4.34
+9029-FEGVJ,Month-to-month,32,Mailed check,79.3,0.38,4.3
+7929-DMBCV,Month-to-month,20,Mailed check,81,0.372,4.29
+4931-TRZWN,Month-to-month,13,Electronic check,71.95,0.418,4.15
+2172-EJXVF,One year,71,Electronic check,105.9,0.283,4.03
+8645-KWHJO,Month-to-month,14,Electronic check,55,0.545,3.99
+2178-PMGCJ,Month-to-month,22,Mailed check,69.7,0.429,3.8
+4824-GUCBY,Month-to-month,22,Electronic check,81.7,0.365,3.72
+5336-UFNZP,One year,65,Electronic check,107.45,0.278,3.68
+1216-JWVUX,Month-to-month,25,Electronic check,75.5,0.395,3.67
+2740-TVLFN,Month-to-month,1,Electronic check,50.15,0.594,3.65
+9912-OMZDS,One year,59,Electronic check,106.15,0.281,3.64
+0248-IPDFW,Month-to-month,1,Electronic check,50.1,0.594,3.59
+3511-APPBJ,One year,23,Credit card (automatic),99.95,0.298,3.59
+3567-PQTSO,One year,53,Electronic check,105.25,0.283,3.55
+5146-CBVOE,Month-to-month,16,Bank transfer (automatic),75.1,0.396,3.5
+5339-TJFEK,Month-to-month,62,Electronic check,105.5,0.281,3.42
+6199-IWKGC,One year,46,Electronic check,100.25,0.296,3.41
+8417-GSODA,One year,28,Bank transfer (automatic),92.2,0.322,3.4
+9812-GHVRI,Month-to-month,40,Bank transfer (automatic),83.85,0.353,3.33
+4860-IJUDE,Month-to-month,13,Credit card (automatic),73.75,0.402,3.31
+6689-VRRTK,One year,44,Credit card (automatic),109.8,0.269,3.25
+3733-LSYCE,Month-to-month,15,Bank transfer (automatic),75.35,0.392,3.17
+6985-HAYWX,Month-to-month,26,Bank transfer (automatic),79.3,0.372,3.07
+3995-WFCSM,Month-to-month,2,Electronic check,60.85,0.484,3.02
+1307-TVUFB,Month-to-month,42,Bank transfer (automatic),79.35,0.371,3
+5553-AOINX,One year,66,Electronic check,104.9,0.279,2.6
+0585-EGDDA,Month-to-month,40,Electronic check,80,0.365,2.58
+2669-OIDSD,Month-to-month,48,Credit card (automatic),100.05,0.292,2.54
+9776-OJUZI,Month-to-month,65,Bank transfer (automatic),95.45,0.306,2.5
+6599-SFQVE,Month-to-month,6,Electronic check,55,0.53,2.5
+6559-RAKOZ,One year,49,Electronic check,97.95,0.298,2.48
+3780-YVMFA,Month-to-month,8,Electronic check,68.55,0.424,2.34
+4343-EJVQB,Month-to-month,7,Mailed check,74.35,0.391,2.33
+7401-RUBNK,Month-to-month,18,Electronic check,74.8,0.389,2.32
+9584-EXCDZ,Month-to-month,17,Bank transfer (automatic),70.5,0.412,2.29
+9842-EFSYY,Month-to-month,4,Mailed check,57.2,0.508,2.29
+7426-GSWPO,Month-to-month,64,Bank transfer (automatic),103.5,0.28,2.19
+0691-NIKRI,One year,40,Credit card (automatic),105.95,0.273,2.13
+8404-FYDIB,Month-to-month,26,Credit card (automatic),86.65,0.333,2
+1436-ZMJAN,Month-to-month,10,Credit card (automatic),67.8,0.425,1.91
+8065-BVEPF,Month-to-month,65,Bank transfer (automatic),99.1,0.29,1.77
+0899-WZRSD,Month-to-month,56,Mailed check,105.35,0.273,1.7
+0929-PECLO,Month-to-month,63,Bank transfer (automatic),89.6,0.32,1.61
+3137-LUPIX,Month-to-month,4,Mailed check,64.4,0.445,1.58
+8033-VCZGH,One year,50,Electronic check,103.95,0.276,1.55
+1930-WNXSB,Month-to-month,58,Electronic check,92.85,0.307,1.38
+2674-MLXMN,Month-to-month,71,Credit card (automatic),99.65,0.286,1.32
+5356-CSVSQ,Month-to-month,3,Electronic check,64.6,0.44,1.2
+7596-LDUXP,One year,12,Credit card (automatic),85.15,0.333,1.05
+9003-CPATH,Month-to-month,42,Electronic check,79.9,0.354,0.98
+8445-DNBAE,Month-to-month,1,Electronic check,50.05,0.565,0.94
+3717-LNXKW,Month-to-month,38,Bank transfer (automatic),91.7,0.308,0.81
+8313-KTIHG,Month-to-month,4,Electronic check,61.3,0.46,0.74
+1658-XUHBX,Month-to-month,59,Credit card (automatic),88.75,0.317,0.7
+7271-AJDTL,Month-to-month,55,Credit card (automatic),94.45,0.297,0.54
+0512-FLFDW,One year,60,Credit card (automatic),100.5,0.279,0.49
+0060-FUALY,Month-to-month,59,Electronic check,94.75,0.296,0.46
+0100-DUVFC,One year,70,Electronic check,104.8,0.267,0.45
+5916-QEWPT,Month-to-month,2,Credit card (automatic),69,0.406,0.43
+0749-IRGQE,Month-to-month,13,Electronic check,45.3,0.618,0.42
+3688-FTHLT,Month-to-month,16,Bank transfer (automatic),63.05,0.444,0.41
+2927-QRRQV,One year,46,Electronic check,94.65,0.295,0.28
+2931-FSOHN,Month-to-month,13,Electronic check,59.9,0.466,0.19
+1370-GGAWX,One year,46,Electronic check,94.15,0.296,0.18
+5839-SUYVZ,Month-to-month,16,Credit card (automatic),74.55,0.374,0.16
+4250-WAROZ,Month-to-month,60,Electronic check,93.25,0.299,0.14
+8294-UIMBA,One year,30,Bank transfer (automatic),94.4,0.295,0.1
+5018-GWURO,Month-to-month,56,Bank transfer (automatic),85.6,0.325,0.06
+1025-FALIX,Month-to-month,26,Credit card (automatic),69.05,0.403,0.06
+7850-VWJUU,Month-to-month,23,Bank transfer (automatic),75,0.371,0.04
+1480-IVEVR,One year,35,Bank transfer (automatic),81.6,0.341,0.04
+6048-QBXKL,Month-to-month,2,Credit card (automatic),56.55,0.492,0.03
